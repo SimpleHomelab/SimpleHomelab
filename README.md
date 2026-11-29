@@ -80,10 +80,10 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 ## 🎬 Latest videos
 
 <!-- YOUTUBE:START -->
+- [Don&#39;t Use mariadb:latest in Docker Compose &lpar;Do This Instead&rpar; #homelab](https://www.youtube.com/shorts/QTJXxzD3FFw)
 - [Test Your OPNsense DNS Redirect With One dig Command #homelab](https://www.youtube.com/shorts/9h9WrRn-lts)
 - [Old Celeron homelab? Check for AVX2 before you update](https://www.youtube.com/shorts/ypdS-C0VeOI)
 - [Deployrr 6: Self-Hosted AI, 160+ Docker Apps - Complete Rewrite](https://www.youtube.com/watch?v=Nuo83uzTWco)
-- [5 Reasons LXC Containers Crush Virtual Machines in Proxmox](https://www.youtube.com/watch?v=k10966gcusU)
 <!-- YOUTUBE:END -->
 
 ## 🧰 Stack
