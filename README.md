@@ -32,7 +32,7 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 
 - 🏗️ Building **[Deployrr](https://github.com/SimpleHomelab/Deployrr)**: one tool to set up a full Docker homelab
 - 📝 Writing guides on Docker, Traefik, Proxmox and self-hosting
-- 💬 Hanging out with 2,000+ homelabbers on [Discord](https://www.simplehomelab.com/discord/)
+- 💬 Hanging out with 2.2K+ homelabbers on [Discord](https://www.simplehomelab.com/discord/)
 
 <br clear="right">
 
@@ -117,7 +117,7 @@ The **[Geek Army](https://www.simplehomelab.com/geek-army/join/)** is the paid m
 </p>
 
 <p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=SimpleHomelab&style=flat-square&color=0969da&label=profile+views">
+  <img alt="Profile views" src="https://visitor-badge.laobi.icu/badge?page_id=SimpleHomelab.SimpleHomelab">
 </p>
 
 <img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:30a14e,50:0969da,100:1a1b27&height=120&section=footer">
