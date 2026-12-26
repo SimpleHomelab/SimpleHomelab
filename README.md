@@ -70,11 +70,11 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 ## 📝 Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [UDMS Part 2: Homelab Hardware I Love: Mini PC, NAS, Free VPS](https://www.simplehomelab.com/homelab-hardware/)
 - [TWIL 2026 Wk49: Docker GC Cron Not Running &lpar;6-Field Trap&rpar;](https://www.simplehomelab.com/docker-gc-cron-not-running/)
 - [TWIL 2026 Wk48: MariaDB Docker Upgrade Mistake I Never Saw](https://www.simplehomelab.com/mariadb-docker-upgrade/)
 - [OPNsense DNS Redirect Breaking Traefik SSL? The Easy Fix](https://www.simplehomelab.com/opnsense-dns-redirect-traefik/)
 - [UDMS Part 1: Ultimate Docker Media Server v3, Made Simple](https://www.simplehomelab.com/ultimate-docker-media-server/)
-- [State of the Site 2026: I’m Back &lpar;and What’s Next&rpar;](https://www.simplehomelab.com/state-of-the-site-2026/)
 <!-- BLOG-POST-LIST:END -->
 
 ## 🎬 Latest videos
