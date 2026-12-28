@@ -80,10 +80,10 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 ## 🎬 Latest videos
 
 <!-- YOUTUBE:START -->
+- [Docker in a Proxmox LXC or on Bare Metal? Do You Need Proxmox First?](https://www.youtube.com/shorts/HKg6zE3eA-s)
 - [Plex hardware transcoding: Intel vs AMD mini PC](https://www.youtube.com/shorts/Q3CtvKQCi7s)
 - [Build a secure homelab in 10 steps #homelab](https://www.youtube.com/shorts/_Lmvqp7DPYc)
 - [Don&#39;t Use mariadb:latest in Docker Compose &lpar;Do This Instead&rpar; #homelab](https://www.youtube.com/shorts/QTJXxzD3FFw)
-- [Test Your OPNsense DNS Redirect With One dig Command #homelab](https://www.youtube.com/shorts/9h9WrRn-lts)
 <!-- YOUTUBE:END -->
 
 ## 🧰 Stack
