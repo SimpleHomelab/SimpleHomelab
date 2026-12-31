@@ -80,10 +80,10 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 ## 🎬 Latest videos
 
 <!-- YOUTUBE:START -->
+- [Docker Socket Proxy: Why Your Dashboard Shouldn&#39;t Get Full Docker Access](https://www.youtube.com/shorts/GUsADgry0-k)
 - [Traefik for Apps Outside Docker: NAS and Proxmox on HTTPS &lpar;Traefikify&rpar;](https://www.youtube.com/shorts/JmsmwR_juRo)
 - [Docker in a Proxmox LXC or on Bare Metal? Do You Need Proxmox First?](https://www.youtube.com/shorts/HKg6zE3eA-s)
 - [Plex hardware transcoding: Intel vs AMD mini PC](https://www.youtube.com/shorts/Q3CtvKQCi7s)
-- [Build a secure homelab in 10 steps #homelab](https://www.youtube.com/shorts/_Lmvqp7DPYc)
 <!-- YOUTUBE:END -->
 
 ## 🧰 Stack
