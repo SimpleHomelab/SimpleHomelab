@@ -80,10 +80,10 @@ I run [SimpleHomelab.com](https://www.simplehomelab.com) (formerly SmartHomeBegi
 ## 🎬 Latest videos
 
 <!-- YOUTUBE:START -->
+- [Oracle Cloud free tier in 2026: what you still get free](https://www.youtube.com/shorts/a27cirXFK-g)
 - [Docker Logs Eating Your Disk? Find the Biggest One With One Alias &lpar;dlogsize&rpar;](https://www.youtube.com/shorts/436iL5VbVfo)
 - [Docker Socket Proxy: Why Your Dashboard Shouldn&#39;t Get Full Docker Access](https://www.youtube.com/shorts/GUsADgry0-k)
 - [Traefik for Apps Outside Docker: NAS and Proxmox on HTTPS &lpar;Traefikify&rpar;](https://www.youtube.com/shorts/JmsmwR_juRo)
-- [Docker in a Proxmox LXC or on Bare Metal? Do You Need Proxmox First?](https://www.youtube.com/shorts/HKg6zE3eA-s)
 <!-- YOUTUBE:END -->
 
 ## 🧰 Stack
